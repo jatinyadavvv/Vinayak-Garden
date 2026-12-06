@@ -1,0 +1,22 @@
+{
+  "name": "Vinayak Garden",
+  "local_name": "विनायक गार्डन",
+  "address": "4H76+W4J, near Balaji Temple, Shikohabad, Aronj, Uttar Pradesh 283135, India",
+  "coordinates": {
+    "latitude": 27.1148438,
+    "longitude": 78.5602555
+  },
+  "whatsapp": "+917982541664",
+  "google_maps_rating_as_supplied": 3.6,
+  "google_maps_review_count_as_supplied": 18,
+  "google_maps_hours_as_supplied": "Open 24 hours",
+  "owner_name": null,
+  "photos": [
+    "venue-entry-decor.webp",
+    "wedding-stage-blue.webp",
+    "wedding-stage-pink.webp",
+    "floral-decor.webp",
+    "garden-event-lawn.webp",
+    "venue-exterior.webp"
+  ]
+}
